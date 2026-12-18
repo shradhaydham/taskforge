@@ -1,6 +1,6 @@
 # TaskForge
 
-Durable background job processing prototype built with FastAPI and SQLite. Independent AI-assisted personal portfolio project; no employer or client code.
+Durable background job processing prototype built with FastAPI and SQLite. Independent personal portfolio project; no employer or client code.
 
 ## Architecture
 
